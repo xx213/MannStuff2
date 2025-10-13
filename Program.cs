@@ -2,7 +2,7 @@
 Console.WriteLine("Hello, World!");
 Console.WriteLine("This is Evan's tricky console app!");
 
-Console.Write("Enter a Single word: ");
+Console.Write("Enter a Single word here: ");
 string input = Console.ReadLine();
 
 char[] reversed = input.ToCharArray();
